@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="Đỗ Đức Duy Thắng, AI researcher: LLM, RAG, AI agents">
+<img src="banner.svg" width="100%" alt="Đỗ Đức Duy Thắng, LLM architecture researcher">
 
 Hi, I'm Thang, an AI researcher and student at Ho Chi Minh City University of Science, VNU-HCM (2024 – 2028, GPA 9.25/10). I work on LLMs, RAG pipelines and tool-using agents.
 
@@ -24,7 +24,7 @@ AI engineer in a team of 5. I built the pipeline behind CinemBot, which answers 
 | :-- | :-- | :-- |
 | [Chest X-ray segmentation and diagnosis](https://github.com/thang2608/Chest-X-ray-Segmentation-and-Diagnosis-of-Pneumonia-and-COVID-19) | AI pipeline, REST backend and deployment. The project reaches 92.5% accuracy and 0.988 lung Dice on 1,350 test images | U-Net, EfficientNet-B3, Grad-CAM, FastAPI, Docker |
 | Han–Viet OCR for Nguyen dynasty records | Processed roughly 800–900 pages of a 1,128-page corpus, with three recognition models and cross-model voting | PaddleOCR, Qwen VLM, SenOCR |
-| [Bloxorz 3D with AI solvers](https://github.com/thang2608/Bloxorz-CSAI-Nhom6) | Team project: a 12-level puzzle game solved with BFS, DFS/IDS, UCS and A\*. The banner replays a BFS solution | Python, Raylib |
+| [Bloxorz 3D with AI solvers](https://github.com/thang2608/Bloxorz-CSAI-Nhom6) | Team project: a 12-level puzzle game solved with BFS, DFS/IDS, UCS and A\* | Python, Raylib |
 | [Data fitting and OLS](https://github.com/thang2608/data-fitting) | OLS, Ridge and Bayesian regression from scratch on Melbourne housing prices, with custom K-fold CV | Python, NumPy |
 | [Solana bank and staking](https://github.com/thang2608/Solana-CPI) | Two smart contracts connected by cross-program invocation | Rust, Anchor |
 
