@@ -1,6 +1,6 @@
 <img src="llm-architecture.svg" width="100%" alt="Đỗ Đức Duy Thắng, LLM architecture researcher">
 
-Hi, I'm Thang, an AI researcher and student at Ho Chi Minh City University of Science, VNU-HCM (2024 – 2028, GPA 9.25/10). I work on LLMs, RAG pipelines and tool-using agents.
+Hi, I'm Thang, an AI researcher and student at Ho Chi Minh City University of Science, VNU-HCM (2024 – 2028, GPA 9.18/10). I work on LLMs, RAG pipelines and tool-using agents.
 
 [LinkedIn](https://www.linkedin.com/in/thang-duy) · [thangduy2608@gmail.com](mailto:thangduy2608@gmail.com) · Ho Chi Minh City, Vietnam
 
